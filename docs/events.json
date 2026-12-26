@@ -82651,5 +82651,50 @@
     "watch_folders": [
       "Project-8d00d036c0"
     ]
+  },
+  {
+    "churn_loc_estimate": 2460526,
+    "counts": {
+      "assets_added": 109,
+      "assets_modified": 2,
+      "assets_removed": 0,
+      "files_added": 137,
+      "files_modified": 4,
+      "files_removed": 0,
+      "folders_added": 4,
+      "folders_modified": 5,
+      "folders_removed": 0
+    },
+    "event_id": "2026-12-26T12:48:10Z",
+    "languages": [
+      {
+        "delta_bytes": 6684,
+        "estimated_loc_delta": 134,
+        "language": "CSS"
+      },
+      {
+        "delta_bytes": 122905023,
+        "estimated_loc_delta": 2458100,
+        "language": "HTML"
+      },
+      {
+        "delta_bytes": 24730,
+        "estimated_loc_delta": 651,
+        "language": "JavaScript"
+      },
+      {
+        "delta_bytes": 62372,
+        "estimated_loc_delta": 1641,
+        "language": "TypeScript"
+      }
+    ],
+    "net_loc_estimate": 2460526,
+    "schema_version": 1,
+    "total_delta_bytes": 169835883,
+    "unknown_delta_bytes": 46837074,
+    "watch_folders": [
+      "Project-dd01af3f91",
+      "Project-8d00d036c0"
+    ]
   }
 ]
