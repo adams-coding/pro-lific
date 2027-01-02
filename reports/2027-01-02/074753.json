@@ -1,0 +1,65 @@
+{
+  "churn_loc_estimate": 10457514,
+  "counts": {
+    "assets_added": 2,
+    "assets_modified": 4,
+    "assets_removed": 11984,
+    "files_added": 2,
+    "files_modified": 6,
+    "files_removed": 21482,
+    "folders_added": 0,
+    "folders_modified": 1780,
+    "folders_removed": 3312
+  },
+  "event_id": "2027-01-02T07:47:53Z",
+  "languages": [
+    {
+      "delta_bytes": -8125716,
+      "estimated_loc_delta": -213835,
+      "language": "C"
+    },
+    {
+      "delta_bytes": -316133,
+      "estimated_loc_delta": -7527,
+      "language": "C++"
+    },
+    {
+      "delta_bytes": -130048,
+      "estimated_loc_delta": -2601,
+      "language": "CSS"
+    },
+    {
+      "delta_bytes": -2972214,
+      "estimated_loc_delta": -59444,
+      "language": "HTML"
+    },
+    {
+      "delta_bytes": -33735,
+      "estimated_loc_delta": -733,
+      "language": "Java"
+    },
+    {
+      "delta_bytes": -273763577,
+      "estimated_loc_delta": -7204305,
+      "language": "JavaScript"
+    },
+    {
+      "delta_bytes": -100947221,
+      "estimated_loc_delta": -2969036,
+      "language": "Python"
+    },
+    {
+      "delta_bytes": -1004,
+      "estimated_loc_delta": -33,
+      "language": "Shell"
+    }
+  ],
+  "net_loc_estimate": -10457514,
+  "schema_version": 1,
+  "total_delta_bytes": -10447590930,
+  "unknown_delta_bytes": -10061301282,
+  "watch_folders": [
+    "Project-dd01af3f91",
+    "Project-8d00d036c0"
+  ]
+}
